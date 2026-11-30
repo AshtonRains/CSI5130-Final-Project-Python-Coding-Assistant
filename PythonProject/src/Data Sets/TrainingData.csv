@@ -1,0 +1,51 @@
+input,function
+Find the largest number,max
+Find the biggest number,max
+Get the highest value,max
+Find the maximum value,max
+What is the largest element in an array,max
+Find the smallest number,min
+Find the lowest value,min
+Get the minimum value,min
+What is the smallest element in an array,min
+Find the lowest number in a list,min
+Calculate the total,sum
+Add all numbers together,sum
+Find the sum of all elements,sum
+Add the values in an array,sum
+Calculate the sum of a list,sum
+Count the elements,len
+Find the length of a list,len
+How many items are in an array,len
+Determine the number of elements,len
+Count the values in a collection,len
+Sort the numbers,sorted
+Arrange numbers in ascending order,sorted
+Arrange values from smallest to largest,sorted
+Put the list in order,sorted
+Sort an array of values,sorted
+Convert a value to an integer,int
+Change a number into an integer,int
+Convert text into an integer,int
+Parse an integer,int
+Turn this value into a whole number,int
+Convert a value to a string,str
+Change a number into text,str
+Turn this variable into a string,str
+Convert text representation,str
+Represent the value as text,str
+Find the absolute value,abs
+Remove the negative sign from a number,abs
+Get the positive magnitude of a number,abs
+Calculate the absolute difference,abs
+Return the magnitude without its sign,abs
+Round a decimal number,round
+Round a number to two decimal places,round
+Get the nearest whole number,round
+Round this value,round
+Reduce decimal precision,round
+Determine the type of a variable,type
+Check the data type,type
+Identify whether a value is an integer or string,type
+Find the variable's type,type
+What kind of object is this,type
