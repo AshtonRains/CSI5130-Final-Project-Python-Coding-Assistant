@@ -3,6 +3,13 @@ By Ashton Rains
 
 A project for CSI 5130. The goal is to create a coding assistant that helps new coders find the right Python functions.
 
+Using:
+
+- Python
+- PyTorch
+- Pandas
+- NumPy
+
 Methods:
 
 - Using LLMS (rejected)
@@ -11,8 +18,7 @@ Methods:
 How to run:
 
 - Make sure Python is installed
-
-- Make to run train.py at least once before running main.py. Would recommend at least 70% Validation Accuracy before running main.py
+- Run train.py at least once before running main.py. Would recommend at least 70% Validation Accuracy before running main.py
 
 
 
